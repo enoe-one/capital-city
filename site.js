@@ -1,5 +1,5 @@
 /* RÉGLAGES : modifie seulement ce bloc */
-const CAPITAL={ip:"survie-des-gens-chill.serv-mc.fr",version:"Java 26.2",discord:"https://discord.gg/kkYPnM22hJ",empireUrl:"" /* adresse du site The Law plus tard */};
+const CAPITAL={ip:"survie-des-gens-chill.serv-mc.fr",version:"Java 26.2",discord:"https://discord.gg/kkYPnM22hJ",empireUrl:"https://enoe-one.github.io/the_law/" /* adresse du site The Law plus tard */};
 document.querySelectorAll("[data-ip]").forEach(e=>e.textContent=CAPITAL.ip);
 document.querySelectorAll("[data-version]").forEach(e=>e.textContent=CAPITAL.version);
 document.querySelectorAll("[data-discord]").forEach(e=>e.href=CAPITAL.discord);
